@@ -9,5 +9,5 @@ import uce.edu.ec.domain.model.Reporte;
 @Transactional
 public class ReporteRepositoryImpl implements PanacheRepositoryBase<Reporte, Integer> {
 
-    
+
 }
