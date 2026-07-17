@@ -42,12 +42,12 @@ public class ReporteService {
     }
 
     // Eliminar
-    public void eliminar(Reporte reporte) {
-         reporteRepo.delete(reporte);
+    public void eliminar(Integer id) {
+         reporteRepo.delete(this.reporteRepo.findById(id));
     } 
 
     public List<Reporte> buscartodos(){
-        return (List<Reporte>) this.reporteRepo.findAll();
+        return this.reporteRepo.findAll().list();
     }
 
     

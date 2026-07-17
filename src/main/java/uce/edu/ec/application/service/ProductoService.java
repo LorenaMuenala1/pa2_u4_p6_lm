@@ -15,7 +15,7 @@ public class ProductoService {
     @Inject
     private ProductoRepositoryImpl productoRepo;
 
-    public void crear(Producto producto){
+    public void guardar(Producto producto){
         this.productoRepo.persist(producto);
     }
 
@@ -24,8 +24,8 @@ public class ProductoService {
 
     }
 
-    public void eliminar(Producto producto){
-        this.productoRepo.delete(producto);
+    public void eliminar(Integer id){
+        this.productoRepo.delete(this.buscarPorId(id));
     }
 
     public void actualizar(Producto productoAct,Integer id){
@@ -38,6 +38,6 @@ public class ProductoService {
     }
 
     public List<Producto> buscartodos(){
-        return (List<Producto>) this.productoRepo.findAll();
+        return this.productoRepo.findAll().list();
 }
 }
