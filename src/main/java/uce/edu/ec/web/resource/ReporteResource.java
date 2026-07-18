@@ -39,7 +39,6 @@ public class ReporteResource {
         this.reporteService.guardar(reporte);
     }
 
-
     @Path("/actualizar/{id}")
     @PUT
     public void actualizar (Reporte reporte, @PathParam("id")Integer id){

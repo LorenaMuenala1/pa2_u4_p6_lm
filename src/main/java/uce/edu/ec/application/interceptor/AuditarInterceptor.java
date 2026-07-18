@@ -40,7 +40,6 @@ public class AuditarInterceptor {
         auditoria.setFechaHoraEjecucion(LocalDateTime.now());
         auditoria.setTiempoEjecucionMs(tiempo);
 
-        auditoriaService.insertar(auditoria);
 
         return resultado;
     }
